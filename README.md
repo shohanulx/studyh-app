@@ -4,7 +4,7 @@
 
 ## Download
 
-**[⬇ Download studyh.apk](https://github.com/shohanulx/studyh-app/raw/main/studyh.apk)** · latest version: **1.0.1**
+**[⬇ Download studyh.apk](https://github.com/shohanulx/studyh-app/raw/main/studyh.apk)** · latest version: **1.0.2**
 
 This link never changes: it always gives the newest version.
 
